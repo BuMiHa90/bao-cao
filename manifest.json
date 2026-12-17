@@ -1,12 +1,12 @@
 {
-  "ban-tin-ttck": {
-    "latest": "2026-12-17"
-  },
-  "mini-investment-desk": {
-    "latest": "2026-11-26"
-  },
-  "vn-market-sentiment": {
-    "latest": "2026-12-14"
-  },
-  "generatedAt": "2026-12-17 07:16"
+    "ban-tin-ttck":  {
+                         "latest":  "2026-12-17"
+                     },
+    "mini-investment-desk":  {
+                                 "latest":  "2026-12-17"
+                             },
+    "vn-market-sentiment":  {
+                                "latest":  "2026-12-14"
+                            },
+    "generatedAt":  "2026-12-17 20:49"
 }
